@@ -21,7 +21,7 @@ The dilemma is then:
 
 - *Would you prefer a <plain>system</plain> that functions well and does not last? Or a <plain>system</plain> that lasts and works badly?*
 
-In the abstract, that question can run for a long time. EIC is not allowed to stay abstract. Every development here has to be testable against the other inventive edifications. The two states already exist as structures in the world:
+In the abstract, that question can run for a long time. CIC is not allowed to stay abstract. Every development here has to be testable against the other parcels. The two states already exist as structures in the world:
 
 1. A perdurable <plain>system that accepts dysfunctionality: C≢ ^ I≢.</plain>
 2. A functional <plain>system that accepts imperdurability: I≡ ^ C≡.</plain>

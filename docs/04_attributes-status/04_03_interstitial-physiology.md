@@ -4,7 +4,7 @@
 
 Most complex systems are either *biological* or *artificial*. Biological systems — from microbes to intelligent animals — evolved with a survival drive: a **perdurability longing**. Artificial systems — from basic tools to advanced A.I. — are built with a performance ambition: a **functionality longing**. The <plain>interaction</plain> of those longings with the status dichotomies is **Interstitial Physiology**.
 
-This is the first time in EIC that a theoretical structure meets a drive. Each longing, on its own, can be coherent.
+This is the first time in CIC that a theoretical structure meets a drive. Each longing, on its own, can be coherent.
 
 - **INTERSTITIAL PHYSIOLOGY**: Set of <plain>interactions</plain> between interstitial longings and <plain>status dichotomies</plain>.
 
@@ -32,6 +32,7 @@ These <plain>interactions</plain> are also of a new kind. The longings *modulate
 **Symbolic Note**: The longing symbols inherit their anchor from the value most associated with their origin: `I≢` (perdurability) and `C≡` (functionality). The subscript "L" marks them as motivational rather than structural.
 
 Most complex systems are one or the other. Some long equally for both. **Humanity** is the nearest case we have; nothing in the model forbids others — a human–A.I. integration, a species we have not met. That simultaneous longing is **Mixed Physiology**.
+
 
 ![Diagram showing the formation of Interstitial Physiology types](../../diagrams/svg/interstitial-physiology-types.svg)
 

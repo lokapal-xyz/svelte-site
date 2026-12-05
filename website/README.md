@@ -2,14 +2,14 @@
 
 SvelteKit app for [lokapal.xyz](https://www.lokapal.xyz). Source:
 [github.com/lokapal-xyz/svelte-site](https://github.com/lokapal-xyz/svelte-site). Vercel Root
-Directory = `website`. Hub at `/` with six sections (Start here, Treatise, EIC-Dex, Edge EIC,
+Directory = `website`. Hub at `/` with six sections (Start here, Treatise, CIC-Dex, Edges,
 Models, About).
 
 Treatise pages come from `../docs/**/*.md` (mdsvex). Glossary and Dex data are loaded at
-build time from `../library/glossary/glossary.yaml` and `../library/eic-dex/eic-dex.yaml`.
+build time from `../library/glossary/glossary.yaml` and `../library/cic-dex/cic-dex.yaml`.
 Models is one page at `/models`. Each model is an entry under a shared introduction, with a
 short recording in `static/models/`. The running models stay in their own repositories.
-Edge EIC loads `../library/edge-eic/edge-eic.yaml` plus `leaves/*.md` (front matter + body,
+Edges loads `../library/edges/edges.yaml` plus `leaves/*.md` (front matter + body,
 tokens on). Diagrams are inlined from `../diagrams/svg/`. Product lock:
 `../design-refs/design-decisions.md` (local; not in git).
 

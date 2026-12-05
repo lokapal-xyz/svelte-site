@@ -1,6 +1,6 @@
 # =============================================================================
-# EDGE EIC — TRUNKS
-# Allowed Core joints a leaf may grow from. Hub grouping follows this order.
+# EDGES — TRUNKS
+# Allowed chapter joints a leaf may grow from. Hub grouping follows this order.
 # Leaf metadata (title, status, lede, chapters) lives in leaves/{id}.md front
 # matter — change status there, not here.
 # =============================================================================

@@ -10,12 +10,11 @@ const sources = import.meta.glob('../../../../docs/**/*.md', {
 const PART_TITLES: Record<string, string> = {
 	'00_front': 'Front matter',
 	'01_introduction': 'Part 1 — Introduction',
-	'02_edified_interstitial_contemplation': 'Part 2 — Edified Interstitial Contemplation',
+	'02_core_interstitial_contemplation': 'Part 2 — Core Interstitial Contemplation',
 	'03_attributes-structure': 'Part 3 — Attributes Structure',
 	'04_attributes-status': 'Part 4 — Attributes Status',
 	'05_attributes-synthesis': 'Part 5 — Attributes Synthesis',
-	'06_edified-intrinsic-transformation': 'Part 6 — Edified Intrinsic Transformation',
-	'07_closing': 'Part 7 — Closing'
+	'06_closing': 'Part 6 — Closing'
 };
 
 function partTitle(dir: string): string {

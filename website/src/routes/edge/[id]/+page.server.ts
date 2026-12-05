@@ -13,7 +13,7 @@ export const load: PageServerLoad = ({ params }) => {
 		leaf,
 		trunk,
 		seo: {
-			title: `${leaf.title} — Edge EIC`,
+			title: `${leaf.title} — Edges`,
 			description: clampDescription(leaf.lede),
 			type: 'article' as const
 		}

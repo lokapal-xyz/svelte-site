@@ -8,6 +8,8 @@ That instability raises a question: *what happens if the required availability o
 
 If their relation is no longer symmetrical, the result is a **detrimental interstitial status**. We already have an operator for that state; until now it had no work. Asymmetry (`≢`) marks it.
 
+In Conciliatorics terms, that is nonreconciliation: Balance and Imbalance are no longer held together as available. The detrimental status is its effect.
+
 - **Available Status**: Imbalance ≡ Balance
 - **Detrimental Status**: Imbalance ≢ Balance
 
@@ -22,7 +24,7 @@ Concatenate those statuses with the accentuations of Consistency and Impermanenc
 | (Impermanence ← Consistency) ^ (Imbalance ≡ Balance) = **Imperdurability** | <plain>(I ← C) ^ (b ≡ B) = **I≡**</plain> |
 | (Impermanence ← Consistency) ^ (Imbalance ≢ Balance) = **Perdurability** | <plain>(I ← C) ^ (b ≢ B) = **I≢**</plain> |
 
-**Symbolic Note**: In each token, the letter is the accentuated <plain>attribute (`C` for Consistency, `I` for Impermanence)</plain>, and the mark to its right (`≡` or `≢`) is the interstitial status. These are not equations. `{C≡}` signals a functional state of <plain>Consistency under a symmetrical balance</plain>. The tokens will carry denser equations later.
+**Symbolic Note**: In each token, the letter is the accentuated <plain>attribute (`C` for Consistency, `I` for Impermanence)</plain>, and the mark to its right (`≡` or `≢`) is the interstitial status. These are not equations. `C≡` signals a functional state of <plain>Consistency under a symmetrical balance</plain>. The tokens will carry denser equations later.
 
 These are the first <plain>Conciliatorics</plain> elements with a clear value <plain>judgement</plain> attached. **Functionality**, the child of a symmetrical status, is desirable; **dysfunctionality** is harmful. That much is intuitive. The desirable connotation of **imperdurability** is not. Still stranger is presenting **perdurability** as detrimental — against a biological instinct that treats lasting as the good.
 

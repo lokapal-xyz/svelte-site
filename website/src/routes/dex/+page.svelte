@@ -31,9 +31,9 @@
 </script>
 
 <main class="dex">
-	<h1>EIC-Dex</h1>
+	<h1>CIC-Dex</h1>
 	<p class="lede">
-		The Core EIC equation graph. Walk a family to see how a concept is formed, what it
+		The CIC equation graph. Walk a family to see how a concept is formed, what it
 		bottoms out on, and what later concepts use it. Definitions stay in the treatise.
 	</p>
 

@@ -4,7 +4,7 @@
 
 Anatomy is a structure. Status is where that structure starts to live.
 
-- **ATTRIBUTES STATUS**: EIC step that studies the <plain>interstitial physiology processes of Behavior Dynamics</plain>.
+- **ATTRIBUTES STATUS**: CIC step that studies the <plain>interstitial physiology processes of Behavior Dynamics</plain>.
 
 ![Diagram showing the components of Attributes Status](../../diagrams/svg/attribute-status.svg)
 

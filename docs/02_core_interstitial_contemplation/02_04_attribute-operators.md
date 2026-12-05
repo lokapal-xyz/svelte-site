@@ -6,7 +6,7 @@ Systems can reach high levels of complexity through the interplay of diverse <pl
 
 A hinge has two leaves. Describing only one of them does not give you a simpler hinge. It gives you a door that cannot move. Rather than working with isolated attributes, we use <plain>**attribute pairs**</plain> as the fundamental systemic unit.
 
-- **ATTRIBUTE PAIR**: The fundamental systemic unit in EIC, used instead of isolated attributes. Inherently contains Side A, Side B, and the dynamic relationship between them.
+- **ATTRIBUTE PAIR**: The fundamental systemic unit in CIC, used instead of isolated attributes. Inherently contains Side A, Side B, and the dynamic relationship between them.
 
 Each pair is already three things at once: one side, the other side, and the relation that holds them. That relation is not an afterthought. <plain>Attribute pairs</plain> that are closely interrelated need to be regarded with equal importance. When they are held that way, the paired set is in a state of **<plain>symmetry</plain>**. If one of the attributes is prioritized, the pair is in a state of **<plain>asymmetry</plain>**. <plain>Symmetry</plain> is balanced interdependence; <plain>asymmetry</plain> is directional prioritization.
 
@@ -40,4 +40,4 @@ The complete set is the following:
 | Accentuation | `←` |
 | Modulation | `→` |
 
-One more note on how the symbols combine: a letter's position inside an expression is part of its meaning, not incidental to it. A prefix attached to a term occupies a different symbolic role than that same letter used as a standalone or core symbol elsewhere — position disambiguates them. Two prefixes sharing a letter, or two core symbols sharing a letter, would be a real collision; a prefix and a core symbol sharing one generally isn't. We'll still flag it explicitly whenever a given case is ambiguous enough that position alone doesn't settle it.
+One more note on how the symbols combine: a letter's position inside an expression is part of its meaning, not incidental to it. A prefix attached to a term occupies a different symbolic role than that same letter used as a standalone or base symbol elsewhere — position disambiguates them. Two prefixes sharing a letter, or two base symbols sharing a letter, would be a real collision; a prefix and a base symbol sharing one generally isn't. We'll still flag it explicitly whenever a given case is ambiguous enough that position alone doesn't settle it. The same holds for the parcel symbols of Part 1: a lone `C` or `T` inside a mark pair names an approach, while the attribute expressions that follow use those same marks only to group longer expressions, never around a lone `C` or `T`.

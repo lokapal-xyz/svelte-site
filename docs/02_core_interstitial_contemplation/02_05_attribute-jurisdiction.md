@@ -6,11 +6,11 @@ The last part of the rule set is the idea that each attribute pair, and each com
 
 - **SYSTEMIC JURISDICTION**: The bounded environment that contains <plain>Conciliatorics</plain> components.
 
-This terminology reaches backward as well as forward. The four inventive parcels each operate within their own *<plain>systemic jurisdiction</plain>*, whose boundaries are defined by the complementarity between their inventive approach and inventive position. A parcel that forgets those boundaries is already on the way to ossification. We now extend the same discipline to the components of Attributes Dynamics:
+This terminology reaches backward as well as forward. The four behavior parcels each operate within their own *<plain>systemic jurisdiction</plain>*, whose boundaries are defined by the intersection of their behavior approach and behavior position. A parcel that forgets those boundaries is already on the way to calcification. We now extend the same discipline to the components of Attributes Dynamics:
 
 - **ATTRIBUTE JURISDICTION**: The bounded environment that contains <plain>Attributes Dynamics</plain> components.
 
-Inventive ossification tends to erode these boundaries. The proper scope of a parcel, or of a concept inside EIC, begins to overreach into others.
+Parcel Calcification tends to erode these boundaries. The proper scope of a parcel, or of a concept inside CIC, begins to overreach into others.
 
 - **JURISDICTIONAL OVERREACH**: The process by which one jurisdiction breaks boundaries to exert control over others.
 
@@ -24,7 +24,9 @@ Overreach is not the only way boundaries fail. Healthy jurisdictional boundaries
 
 A standards body that will not speak to the engineers who implement the <plain>standard</plain> has dissociated: the boundary is intact as a wall, and useless as a border. Two offices merged until a decision has no owner have dissolved: there is no longer a jurisdiction to be honest about. A court that knows it is not a legislature, and still has to work with one, is closer to differentiation — a distinct role, in contact.
 
-With that framework in place, we can name a starting environment for the next EIC concepts:
+The same terms read back onto the parcels. A Core closed off from the other Cores is the clearest case of dissociation: a silo with a Shell for a wall. The Edge, the parcel's foreign minister, is where systemic diplomacy happens: dialogue between jurisdictions, under the authority of the Core.
+
+With that framework in place, we can name a starting environment for the next CIC concepts:
 
 1. We begin with the **spatial** and **temporal** <plain>attribute pair</plain>.
 2. The spatial <plain>attribute</plain> expands into the **<plain>stillness</plain>** and **<plain>movement</plain>** <plain>attribute pair</plain>.
@@ -32,6 +34,7 @@ With that framework in place, we can name a starting environment for the next EI
 4. These three <plain>attribute</plain> pairs are contained by the **<plain>primary jurisdiction</plain>**.
 
 - **PRIMARY JURISDICTION**: The initial environment of <plain>attribute</plain> pairs within <plain>Attributes Dynamics</plain>.
+
 
 ![Diagram showing the components of the Primary Jurisdiction](../../diagrams/svg/primary-jurisdiction.svg)
 

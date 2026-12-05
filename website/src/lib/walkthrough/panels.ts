@@ -1,7 +1,7 @@
 // Keep aligned with misc/entry-point-content.md.
 
 export type MarkKind =
-	'intervention' | 'anatomy' | 'physiology' | 'synthesis' | 'jay' | 'sparrow' | 'dove' | 'crow';
+	'parcels' | 'anatomy' | 'physiology' | 'synthesis' | 'jay' | 'sparrow' | 'dove' | 'crow';
 
 export type Lens = {
 	term: string;
@@ -25,55 +25,55 @@ export const PANELS: Panel[] = [
 	{
 		id: 'intro',
 		kicker: 'Start here',
-		title: 'A perspective inside Systemics',
+		title: 'A model of Behavior Dynamics',
 		paragraphs: [
 			'The analytical study of systems has many homes — mathematics, cybernetics, ecology, philosophy among them — and no settled agreement about whether they should be forced into one science. Conciliatorics does not try to settle that. It assumes a meta-discipline, Systemics, that can contain those perspectives without demanding they merge.',
-			'Inside that container, Conciliatorics is a perspective that aims to reconcile the ways we approach systems.',
-			'What follows is a map of the load-bearing joints of that perspective. It is not a summary of the treatise, and it is not a sequence of independent insights. Each idea is a signpost in one analytical synthesis. The treatise remains the argument.'
+			'Inside that container the line of descent is Systemics, then Behavior Dynamics, then Conciliatorics. Behavior Dynamics examines systems under the lens of behavior: a medium shift induced by system members. Conciliatorics is the model that analyses dysfunctional processes caused by nonreconciled systemic components, and examines how to reconcile them.',
+			'What follows is a map of the load-bearing joints of that model. It is not a summary of the treatise, and it is not a sequence of independent insights. Each idea is a signpost in one analytical synthesis. The treatise remains the argument.'
 		]
 	},
 	{
 		id: 'method-focus',
-		kicker: 'Inventive intervention',
+		kicker: 'Behavior Dynamics',
 		title: 'Method and focus',
-		mark: 'intervention',
+		mark: 'parcels',
 		paragraphs: [
-			'Whenever inventive intervention is performed, there is always a method and a focus. They are not optional extras, and they are not performed in isolation from the system, the member, and the medium — only emphasized.',
-			'The method is either Contemplation or Transformation. Contemplation emphasizes the intervener: knowledge-building and judgement. Transformation emphasizes the system: concrete change and performance. The focus is either Intrinsicality or Interstitiality. Intrinsicality emphasizes the intervenable, and the properties inherent to it. Interstitiality emphasizes the systemic, and the properties that hold between things.',
+			'Every behavior can be described in two independent ways: how it is carried out, and what it is aimed at. Both are emphases. The system, the member, and the medium stay present either way.',
+			'The method is either Contemplation or Transformation. Contemplation emphasizes the system: knowledge-building and judgement. Transformation emphasizes the medium: concrete change and performance. The focus is either Intrinsicality or Interstitiality. Interstitiality emphasizes the system, and the properties that hold between things. Intrinsicality emphasizes the medium, and the properties inherent to it.',
 			'A ceramic mug and a glass mug differ by an intrinsic property: the material. That a mug is "yours" is interstitial. It arises from the relation you develop with the object, and is not inherent to you or to the mug.'
 		]
 	},
 	{
 		id: 'four-parcels',
-		kicker: 'Inventive intervention',
+		kicker: 'Behavior parcels',
 		title: 'Four parcels',
-		mark: 'intervention',
+		mark: 'parcels',
 		paragraphs: [
-			'Method and focus cross. The resulting configurations are the Inventive Parcels: Intrinsic Contemplation, Interstitial Contemplation, Intrinsic Transformation, and Interstitial Transformation. They can be small actions or long endeavors, performed by one intervener or by many. They are never, in this model, four unrelated practices.',
-			'When a parcel develops continuously and expansively, it becomes an Inventive Edification. As a convenience of orientation — not as a claim that the fields are the parcels — the four edifications may be associated with the sciences, technology, philosophy, and the arts. If the parcel names are still abstract, those associations are a way in.',
-			'What matters for Conciliatorics is the order of priority. Edification is meant to remain subordinate to the systems it serves. The moment the framework is treated as more important than the members, the medium, and the system it was built to enhance, the relationship has already inverted.'
+			'Method and focus cross. The resulting configurations are the Behavior Parcels: Intrinsic Contemplation, Interstitial Contemplation, Intrinsic Transformation, and Interstitial Transformation. They can be small actions or long endeavors, performed by one member or by many. They are never, in this model, four unrelated practices. Behavior Dynamics ends with these four.',
+			'When a parcel develops continuously, that process is Parcel Edification, and its result is a Parcel Core. As a way in — not as a claim that the fields are the parcels — the four Cores may be associated with the sciences, technology, philosophy, and the arts.',
+			'What matters for Conciliatorics is the order of priority. A Core is meant to serve the system, its members, and its medium. The moment the parcel is treated as more important than those, the relationship has already inverted.'
 		]
 	},
 	{
-		id: 'ossification',
-		kicker: 'Inventive intervention',
-		title: 'Ossification',
-		mark: 'intervention',
+		id: 'calcification',
+		kicker: 'Parcel calcification',
+		title: 'Calcification',
+		mark: 'parcels',
 		paragraphs: [
-			'That inversion is Inventive Ossification: a once-dynamic edification that has begun to demand that the system pass through its filter. A healthy tension between intrinsicality and interstitiality becomes dogmatic separation. Open fields calcify into ideologies — scientism, technologism, philosophism, aestheticism — and the interveners most devoted to an ossified parcel start requiring loyalty.',
-			'The conflict then runs on several fronts at once: inside a parcel, over which values should dominate; between parcels, each trying to subordinate the others; and between those who would preserve the ossification and those who would not.',
-			'Philosophy is treated here as the parcel most at risk. It has historically given itself license to analyze whatever feels appropriate, and so has the weakest habit of stating where it stops. That is one reason the treatise develops the philosophical parcel first.'
+			'That inversion is Parcel Calcification: dysfunction showing up in a behavior parcel. Nonreconciliation is the cause; dysfunction is the effect. The result is a Parcel Shell, a closed barrier around the Core, not a replacement of it. Open fields calcify into ideologies — scientism, technologism, philosophism, aestheticism — and the members most devoted to a Shell start requiring that the system pass through their filter.',
+			'The conflict then runs on several fronts at once: inside a parcel, over which values should dominate; between Shells, each trying to subordinate the others; and between those who would preserve the Shell and those who would not.',
+			'Philosophy is treated here as the parcel most at risk of calcification, which is one reason the treatise develops that parcel first.'
 		]
 	},
 	{
 		id: 'conciliation',
-		kicker: 'Inventive intervention',
+		kicker: 'Parcel conciliation',
 		title: 'Conciliation',
-		mark: 'intervention',
+		mark: 'parcels',
 		paragraphs: [
-			'Inventive Conciliation is the restoration of functional processes in that edification. It is not a victory condition, and it is not a new ideology to replace the old one. Ossification is a fracture in the relation among parcels; conciliation restores their reciprocal character, so that an outcome in one remains congruent with how the others engage the same system.',
-			'One form of this work stands as a constitution rather than a checklist. The articles can be invoked separately: identify which parcel has ossified, watch for outcomes that invalidate the others, revise until no parcel is dismissed, keep a focus without losing the periphery. None of this is completed once. Edification can ossify again at any moment. Conciliation has to be practiced as a continuous task, under the permanent pressure of ambition, intrigue, and identitarian blindness.',
-			'This is why Conciliatorics exists as a named perspective: to reconcile inventive intervention with the systems it claims to serve, instead of letting any one parcel become the world.'
+			'Parcel Conciliation is the restoration of functional processes in behavior parcels. It is not a victory condition, and it is not a new ideology to replace the old one. Calcification is a fracture in the relation among Cores; conciliation restores their reciprocal character, so that an outcome in one remains congruent with how the others engage the same system.',
+			'One standing method is the Conciliation Guidelines: six items, each invocable on its own. Identify which parcel has calcified, explore how its outcome meets the others, note friction, revise until no parcel is dismissed, keep a focus without losing the periphery, and refine the method without dropping the rest of the toolset. None of this is completed once. Edification can calcify again at any moment. Conciliation has to be practiced as a continuous task, under the permanent pressure of ambition, intrigue, and identitarian blindness.',
+			'An Edge is the bridge between parcels. The Core has authority over it. An Edge never rewrites the Core, and an Edge has no state of its own. Conciliatorics exists to keep that relation in force, instead of letting any one parcel become the world.'
 		]
 	},
 	{
@@ -82,8 +82,8 @@ export const PANELS: Panel[] = [
 		title: 'Four methods, equal weight',
 		mark: 'anatomy',
 		paragraphs: [
-			'The treatise then develops one parcel in depth: Edified Interstitial Contemplation, or EIC — philosophy, chosen because it is the most liable to ossify. EIC keeps to interstitial attributes, the relational properties that hold between things, rather than claiming jurisdiction over everything that exists. That narrowing is a discipline, not a lack of ambition.',
-			'What EIC hands an analyst at the structural level is Interstitial Anatomy: four methods of equal weight. Discernment, Observation, Resolution, and Operation. Accentuating one is a temporary focus; the other three remain in play. A potential capacity — the ability to discern — is not the same as a concrete act, a member discerning. The names used here are the acts.'
+			'The treatise then develops one parcel in depth: Core Interstitial Contemplation, or CIC — philosophy, symbol )C(, chosen because it is the most liable to calcify. CIC keeps to interstitial attributes, the relational properties that hold between things, rather than claiming jurisdiction over everything that exists. That narrowing is a discipline, not a lack of ambition.',
+			'What CIC hands an analyst at the structural level is Interstitial Anatomy: four methods of equal weight. Discernment, Observation, Resolution, and Operation. Accentuating one is a temporary focus; the other three remain in play. A potential capacity — the ability to discern — is not the same as a concrete act, a member discerning. The names used here are the acts.'
 		]
 	},
 	{
@@ -194,7 +194,7 @@ export const PANELS: Panel[] = [
 		title: 'The treatise',
 		paragraphs: [
 			'The treatise is the integrated development of what these panels have indicated: the operators, the diagrams, the vocabulary, and the rest of the joints.',
-			'Core EIC — from the opening of Attributes Dynamics through Status Reciprocity — is complete as a structure. What grows past that floor, Edge EIC and Edified Intrinsic Transformation (EIT) among them, is how you can tell the work is still being built rather than closed.'
+			'CIC — from the opening of Attributes Dynamics through Status Reciprocity — is the developed parcel. The other three stay open on purpose. Further extensions can grow as Edges, one leaf at a time.'
 		],
 		actions: [
 			{

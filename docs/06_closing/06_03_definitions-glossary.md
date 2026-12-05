@@ -8,97 +8,97 @@ This is a curated list of core concepts, theoretical terms, and systemological l
 
 - **SYSTEMICS**: A meta-discipline that groups different perspectives on the study of systems.
 
-- **CONCILIATORICS**: A perspective within Systemics that aims to reconcile the ways we approach systems.
+- **BEHAVIOR DYNAMICS**: A systemics framework that examines systems under the lens of behavior.
+
+- **CONCILIATORICS**: A behavior dynamics model that analyses dysfunctional processes caused by nonreconciled systemic components, and examines how to reconcile them.
 
 ---
 
-- **BEHAVIOR DYNAMICS**: A model containing one main systemic phenomenon (**Behavior**) and three main systemic entities (**System**, **Member**, **Medium**).
-
-- **BEHAVIOR**: The <plain>transformation</plain> of a medium by system members.
+- **BEHAVIOR**: A medium shift induced by system members.
 
 - **SYSTEM**: An environment where interrelated members express behavior.
 
 - **MEMBER**: A unit that expresses behavior within a system.
 
-- **MEDIUM**: Components of a system transformed by its members to express their behavior.
+- **MEDIUM**: Substance of a system shifted by its members to express behavior.
 
 ---
 
-- **SYSTEMIC INTERVENTION**: Action performed by a member that seeks to influence the behavior of a system.
+- **BEHAVIOR APPROACH**: The method of a medium shift induced by system members.
 
-- **INTERVENER**: Member who intervenes in a system.
+- **BEHAVIOR POSITION**: The focus of a medium shift induced by system members.
 
-- **INVENTIVE SYSTEMIC INTERVENTION**: Exploration of a system's medium that seeks to influence its behavior.
+- **CONTEMPLATION**: Behavior approach with emphasis on the *system*. Relates to *knowledge building* and *<plain>judgement</plain>*.
 
----
+- **TRANSFORMATION**: Behavior approach with emphasis on the *medium*. Relates to *concrete change* and *performance*.
 
-- **INVENTIVE PARCELLATION**: Primary structure of inventive intervention.
+- **INTRINSICALITY**: Behavior position with emphasis on the *medium*. Relates to *direct engagement* and *inherent properties*.
 
-- **INVENTIVE APPROACH**: Method of inventive intervention.
+- **INTERSTITIALITY**: Behavior position with emphasis on the *system*. Relates to *intangible outcomes* and *relational properties*.
 
-- **INVENTIVE POSITION**: Focus of inventive intervention.
-
-- **CONTEMPLATION**: Inventive approach with emphasis on the *intervener*. Relates to *knowledge building* and *<plain>judgement</plain>*.
-
-- **TRANSFORMATION**: Inventive approach with emphasis on the *system*. Relates to *concrete change* and *performance*.
-
-- **INTRINSICALITY**: Inventive position with emphasis on the *intervenable*. Relates to *direct engagement* and *inherent properties*.
-
-- **INTERSTITIALITY**: Inventive position with emphasis on the *systemic*. Relates to *intangible outcomes* and *relational properties*.
-
-- **INVENTIVE PARCELS**: Main configurations of inventive parcellation: Intrinsic Contemplation, Intrinsic Transformation, Interstitial Contemplation and Interstitial Transformation.
+- **BEHAVIOR PARCEL**: Intersection of a behavior approach and a behavior position. The four are Intrinsic Contemplation, Intrinsic Transformation, Interstitial Contemplation, and Interstitial Transformation.
 
 ---
 
-- **INVENTIVE EDIFICATION**: Continuous and expansive development of inventive parcels.
+- **PARCEL EDIFICATION**: The development process of behavior parcels.
 
-- **EDIFIED INTRINSIC CONTEMPLATION**: Intrinsic Contemplation, edified. Field association — Sciences. Not developed in this treatise.
+- **PARCEL CORE**: The result of Parcel Edification.
 
-- **EDIFIED INTRINSIC TRANSFORMATION**: Intrinsic Transformation, edified. Field association — Technology. Developed in Part 6 as EIT.
+- **CORE INTRINSIC CONTEMPLATION**: Contemplation × Intrinsicality, edified. Field association — Sciences. Symbol `(C)`.
 
-- **EDIFIED INTERSTITIAL CONTEMPLATION**: Interstitial Contemplation, edified. Field association — Philosophy. Developed in depth as EIC (Parts 2-5).
+- **CORE INTRINSIC TRANSFORMATION**: Transformation × Intrinsicality, edified. Field association — Technology. Symbol `(T)`.
 
-- **EDIFIED INTERSTITIAL TRANSFORMATION**: Interstitial Transformation, edified. Field association — The Arts. Not developed in this treatise.
+- **CORE INTERSTITIAL CONTEMPLATION**: Contemplation × Interstitiality, edified. Field association — Philosophy. Developed in depth as CIC (Parts 2–5). Symbol `)C(`.
 
----
-
-- **INVENTIVE OSSIFICATION**: The manifestation of dysfunctional processes in inventive edification.
-
-- **OSSIFIED INTRINSIC CONTEMPLATION**: Ossified form of Edified Intrinsic Contemplation. Associated ideology — Scientism.
-
-- **OSSIFIED INTRINSIC TRANSFORMATION**: Ossified form of Edified Intrinsic Transformation. Associated ideology — Technologism.
-
-- **OSSIFIED INTERSTITIAL CONTEMPLATION**: Ossified form of Edified Interstitial Contemplation. Associated ideology — Philosophism.
-
-- **OSSIFIED INTERSTITIAL TRANSFORMATION**: Ossified form of Edified Interstitial Transformation. Associated ideology — Aestheticism.
+- **CORE INTERSTITIAL TRANSFORMATION**: Transformation × Interstitiality, edified. Field association — The Arts. Symbol `)T(`.
 
 ---
 
-- **INVENTIVE CONCILIATION**: The restoration of functional processes in inventive edification.
+- **PARCEL CALCIFICATION**: The manifestation of dysfunctional processes in behavior parcels. Nonreconciliation is the cause; dysfunction is the effect.
 
-- **PARCELS COUNCIL**: A standing method for facilitating conciliation, structured as a constitution of individually-invocable articles rather than a sequential procedure.
+- **PARCEL SHELL**: The result of Parcel Calcification. A Shell can be restored with Parcel Conciliation.
+
+- **SHELL INTRINSIC CONTEMPLATION**: Calcified form of Core Intrinsic Contemplation. Associated ideology — Scientism. Symbol `[C]`.
+
+- **SHELL INTRINSIC TRANSFORMATION**: Calcified form of Core Intrinsic Transformation. Associated ideology — Technologism. Symbol `[T]`.
+
+- **SHELL INTERSTITIAL CONTEMPLATION**: Calcified form of Core Interstitial Contemplation. Associated ideology — Philosophism. Symbol `]C[`.
+
+- **SHELL INTERSTITIAL TRANSFORMATION**: Calcified form of Core Interstitial Transformation. Associated ideology — Aestheticism. Symbol `]T[`.
 
 ---
 
-## Part 2: Edified Interstitial Contemplation
+- **PARCEL CONCILIATION**: The restoration of functional processes in behavior parcels.
+
+- **CONCILIATION GUIDELINES**: A standing method for facilitating Parcel Conciliation, structured as a set of individually invocable items rather than a sequential procedure.
+
+---
+
+- **PARCEL EDGE**: A bridge between other Behavior Parcels. An Edge has no state. The Core has authority over it, and it never rewrites the Core.
+
+The sixteen parcel symbols, including the raw and edge forms, are listed in the Symbols Glossary.
+
+---
+
+## Part 2: Core Interstitial Contemplation
 
 - **ATTRIBUTE**: Specific quality of a system, member or a medium. In this framework, an attribute is not merely a passive trait but a dynamic component that interacts with behavior, structure, and purpose.
 
-- **ATTRIBUTES DYNAMICS**: An EIC model designed to promote analytical exploration and integration of attributes.
+- **ATTRIBUTES DYNAMICS**: A CIC model designed to promote analytical exploration and integration of attributes.
 
-- **ATTRIBUTES REGULATION**: EIC step that provides the rule set to explore the attributes structure and status.
+- **ATTRIBUTES REGULATION**: CIC step that provides the rule set to explore the attributes structure and status.
 
-- **ATTRIBUTES STRUCTURE**: EIC step that explores the interstitial anatomy components of Behavior Dynamics.
+- **ATTRIBUTES STRUCTURE**: CIC step that explores the interstitial anatomy components of Behavior Dynamics.
 
-- **ATTRIBUTES STATUS**: EIC step that studies the interstitial physiology processes of Behavior Dynamics.
+- **ATTRIBUTES STATUS**: CIC step that studies the interstitial physiology processes of Behavior Dynamics.
 
-- **ATTRIBUTES SYNTHESIS**: EIC step that integrates the exploration of attributes structure and status.
+- **ATTRIBUTES SYNTHESIS**: CIC step that integrates the exploration of attributes structure and status.
 
 ---
 
 - **ATTRIBUTE POSITION**: Focus of systemic attributes. The two main attributes positions are *intrinsic attributes* and *interstitial attributes*.
 
-- **ATTRIBUTE PAIR**: The fundamental systemic unit in EIC, used instead of isolated attributes. Inherently contains Side A, Side B, and the dynamic relationship between them — held in *symmetry* if both sides carry equal importance, *asymmetry* if one is prioritized.
+- **ATTRIBUTE PAIR**: The fundamental systemic unit in CIC, used instead of isolated attributes. Inherently contains Side A, Side B, and the dynamic relationship between them — held in *symmetry* if both sides carry equal importance, *asymmetry* if one is prioritized.
 
 - **SYMMETRY**: `≡` — balanced, mutually-interdependent relationship between the sides of an attribute pair.
 
@@ -342,42 +342,3 @@ This is a curated list of core concepts, theoretical terms, and systemological l
 - **DECENTRALIZATION**: Intrinsic <plain>attribute</plain> correlate of Conciliation Synthesis; the functional-status pole of Status Reciprocity.
 
 ---
-
-- **CORE EIC**: The foundational, integrated development of EIC, running from Attributes Dynamics through the close of Attributes Synthesis.
-
-- **EDGE EIC**: Additional EIC development extending beyond Core EIC into specific, still-evolving methods. <plain>Individual</plain> Edge EIC concepts don't need to cover every Core EIC component symmetrically, and can grow independently of one another.
-
-- **OPERATIONAL STATUS**: The first developed Edge EIC concept — functional/dysfunctional gradation, via Sub/Supra/Hypo/Hyper modulators, applied to the Operation compass's four cardinal directions. Currently developed for Operation only.
-
-- **SUB / SUPRA**: Functional <plain>accentuation</plain> modulators — reduced (Sub) or heightened (Supra) emphasis on an Operation direction — that preserve complementarity with its pair, paralleling Symmetry.
-
-- **HYPO / HYPER**: Dysfunctional <plain>accentuation</plain> modulators — reduced (Hypo) or heightened (Hyper) emphasis on an Operation direction — whose emphasis has broken complementarity with its pair, paralleling Asymmetry. Not an "Anti-" framing: they mark a dysfunctional degree of the same direction, not opposition to it.
-
----
-
-## Part 6: Edified Intrinsic Transformation
-
-- **SYSTEMIC DIPLOMACY**: A jurisdiction's <plain>awareness</plain> of its own distinct role, cultivating healthy <plain>interaction</plain> with neighboring jurisdictions rather than isolating itself (dissociation) or merging into them (dissolution).
-
-- **AI ASSISTANCE**: The use of AI systems to support work with Conciliatorics. What that support can do is graded by readiness. The interpretive step remains Contemplation, and remains with the intervener.
-
-- **COMPUTATIONAL SYSTEMICS**: The computational development of models, simulations, and multi-agent arrangements that engage the perspectives grouped under Systemics.
-
-- **COMPUTATIONAL CONCILIATORICS**: The development of computational models and multi-agent systems according to Conciliatorics principles, such as synthesis distinctions, longings, and operational gradations.
-
-- **AGENT-BASED MODEL**: A computational model in which autonomous agents interact with one another and with an environment according to explicit rules, producing system-level patterns from those local interactions.
-
-- **MODELING TARGET**: The concrete phenomenon, process, or operation that a model is built to represent and that can be observed independently of the model's internal rules.
-
-- **MODELING MECHANIC**: A specific rule, update procedure, constraint, or interaction pattern by which agents in a model enact the modeling target.
-
-- **MULTI-AGENT SYSTEM**: A system composed of multiple interacting agents that coordinate, cooperate, or compete in order to carry out tasks or achieve goals, whether in simulation or in operational software.
-
-- **EIT-MAS**: A multi-agent system constructed under the Conciliatorics framework.
-
-- **INTRINSIC MODULE**: A defined software component, identified by what it is and how it is built.
-
-- **INTERSTITIAL MODULE**: A dynamic software <plain>arrangement</plain>, identified by how it relates to the system as a whole.
-
-- **REALIZATION**: The relation by which one or more intrinsic modules carry out an interstitial module.
-

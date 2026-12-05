@@ -1,6 +1,6 @@
 import { parse } from 'yaml';
 import type { DexEntry, DexFamily, DexKind, GlossaryTerm } from '$lib/library/types';
-import dexSource from '../../../../library/eic-dex/eic-dex.yaml?raw';
+import dexSource from '../../../../library/cic-dex/cic-dex.yaml?raw';
 import glossarySource from '../../../../library/glossary/glossary.yaml?raw';
 
 type RawGlossary = {
@@ -146,7 +146,7 @@ export function loadDexFamilies(): DexFamily[] {
 		families.push(family);
 	}
 	if (families.length === 0) {
-		throw new Error('eic-dex.yaml is missing a families catalog');
+		throw new Error('cic-dex.yaml is missing a families catalog');
 	}
 	familyCache = families;
 	return families;

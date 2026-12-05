@@ -1,6 +1,6 @@
 # =============================================================================
-# EIC-DEX — EQUATION LEDGER
-# A derivation-graph overlay for Edified Interstitial Contemplation (Parts 2-5).
+# CIC-DEX — EQUATION LEDGER
+# A derivation-graph overlay for Core Interstitial Contemplation (Parts 2-5).
 #
 # WHAT THIS FILE IS. Every entry here has a stated operator equation somewhere
 # in the treatise — either as the thing being derived, or as an input to one.
@@ -9,10 +9,9 @@
 # primitives (roots), and the family it belongs to in the Dex UI. Display names
 # and definitions still live in glossary.yaml and are joined by `id`.
 #
-# SCOPE. Only Core EIC (Parts 2-5). Part 1 and EIT (Part 6) are out of bounds
-# by the treatise's own jurisdiction logic. Edge EIC — Operational Status and
-# the Sub/Supra/Hypo/Hyper modulators in 05_07 — stays out until that branch
-# is explicitly unfrozen. Purely descriptive EIC terms with no equation stay
+# SCOPE. CIC only (Parts 2-5). Part 1 states the parcel frame and is out.
+# The removed Operational Status chapter and its modulators stay out. Edges
+# stay out of this file. Purely descriptive CIC terms with no equation stay
 # in glossary.yaml alone.
 #
 # KIND is inferred by the website loader, not stored here:

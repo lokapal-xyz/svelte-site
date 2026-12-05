@@ -16,4 +16,4 @@ Do not edit the PDF by hand. Change the markdown or SVGs and rerun.
 python3 book/consolidate.py
 ```
 
-Reads `docs/` and writes `book/_build/conciliatorics.md`. The chapter files are not modified. `<plain>` tags are unwrapped and diagram image links are dropped. The file opens with a table of contents. Part 7 includes the Epilogue only. Pass `-o path.md` to write somewhere else. The script refuses to write into `docs/`.
+Reads `docs/` and writes `book/_build/conciliatorics.md`. The chapter files are not modified. `<plain>` tags are unwrapped and diagram image links are dropped. The file opens with a table of contents. Part 6 includes the Epilogue only. Pass `-o path.md` to write somewhere else. The script refuses to write into `docs/`.

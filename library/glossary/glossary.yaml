@@ -7,7 +7,7 @@
 #   id          kebab-case unique identifier (stable — used for cross-refs / future URLs)
 #   term        display name
 #   symbol      notational symbol, if one exists (string, may contain unicode operators)
-#   part        source chapter (folder name under docs/)
+#   part        source part (folder name under docs/)
 #   jurisdiction  the attribute jurisdiction this concept belongs to, if applicable
 #   pair        the other half of this concept's attribute pair, if it has one (by id)
 #   equation    the origin equation/derivation, if one exists, using glossary ids or symbols
@@ -37,22 +37,28 @@ terms:
   - id: conciliatorics
     term: Conciliatorics
     part: 01_introduction
-    definition: A perspective within Systemics that aims to reconcile the ways we approach systems.
-    related: [systemics, inventive-conciliation]
+    definition: >
+      A behavior dynamics model that analyses dysfunctional processes caused by
+      nonreconciled systemic components, and examines how to reconcile them.
+    related: [systemics, behavior-dynamics, parcel-conciliation]
 
   - id: behavior-dynamics
     term: Behavior Dynamics
     part: 01_introduction
-    definition: >
-      A model containing one main systemic phenomenon (Behavior) and three main systemic
-      entities (System, Member, Medium).
-    related: [behavior, system, member, medium]
+    definition: A systemics framework that examines systems under the lens of behavior.
+    notes: >
+      One main systemic phenomenon (Behavior) and three main systemic entities
+      (System, Member, Medium).
+    related: [behavior,
+              system,
+              member,
+              medium]
 
   - id: behavior
     term: Behavior
     part: 01_introduction
     jurisdiction: Behavior Dynamics
-    definition: The transformation of a medium by system members.
+    definition: A medium shift induced by system members.
 
   - id: system
     term: System
@@ -70,246 +76,300 @@ terms:
     term: Medium
     part: 01_introduction
     jurisdiction: Behavior Dynamics
-    definition: Components of a system transformed by its members to express their behavior.
+    definition: Substance of a system shifted by its members to express behavior.
 
-  - id: systemic-intervention
-    term: Systemic Intervention
+  - id: behavior-approach
+    term: Behavior Approach
     part: 01_introduction
-    definition: Action performed by a member that seeks to influence the behavior of a system.
-    related: [intervener, inventive-systemic-intervention]
+    definition: The method of a medium shift induced by system members.
+    related: [contemplation, transformation, behavior]
 
-  - id: intervener
-    term: Intervener
+  - id: behavior-position
+    term: Behavior Position
     part: 01_introduction
-    definition: Member who intervenes in a system.
-    notes: Does not preclude the member from holding other interaction labels simultaneously.
-
-  - id: inventive-systemic-intervention
-    term: Inventive Systemic Intervention
-    symbol: null
-    part: 01_introduction
-    definition: Exploration of a system's medium that seeks to influence its behavior.
-    notes: Referred to for short as "Inventive Intervention." Its complement is Non-Inventive Systemic Intervention (not developed further).
-
-  - id: inventive-parcellation
-    term: Inventive Parcellation
-    part: 01_introduction
-    definition: Primary structure of inventive intervention.
-    related: [inventive-approach, inventive-position, inventive-parcels]
-
-  - id: inventive-approach
-    term: Inventive Approach
-    part: 01_introduction
-    definition: Method of inventive intervention.
-    related: [contemplation, transformation]
-
-  - id: inventive-position
-    term: Inventive Position
-    part: 01_introduction
-    definition: Focus of inventive intervention.
-    related: [intrinsicality, interstitiality]
+    definition: The focus of a medium shift induced by system members.
+    related: [intrinsicality, interstitiality, behavior]
 
   - id: contemplation
     term: Contemplation
     part: 01_introduction
-    jurisdiction: Inventive Approach
-    definition: Inventive approach with emphasis on the intervener. Relates to knowledge building and judgement.
+    jurisdiction: Behavior Approach
+    definition: Behavior approach with emphasis on the system. Relates to knowledge building and judgement.
     pair: transformation
 
   - id: transformation
     term: Transformation
     part: 01_introduction
-    jurisdiction: Inventive Approach
-    definition: Inventive approach with emphasis on the system. Relates to concrete change and performance.
+    jurisdiction: Behavior Approach
+    definition: Behavior approach with emphasis on the medium. Relates to concrete change and performance.
     pair: contemplation
-
-  - id: intrinsicality
-    term: Intrinsicality
-    part: 01_introduction
-    jurisdiction: Inventive Position
-    definition: Inventive position with emphasis on the intervenable. Relates to direct engagement and inherent properties.
-    pair: interstitiality
 
   - id: interstitiality
     term: Interstitiality
     part: 01_introduction
-    jurisdiction: Inventive Position
-    definition: Inventive position with emphasis on the systemic. Relates to intangible outcomes and relational properties.
+    jurisdiction: Behavior Position
+    definition: Behavior position with emphasis on the system. Relates to intangible outcomes and relational properties.
     pair: intrinsicality
 
-  - id: inventive-parcels
-    term: Inventive Parcels
+  - id: intrinsicality
+    term: Intrinsicality
+    part: 01_introduction
+    jurisdiction: Behavior Position
+    definition: Behavior position with emphasis on the medium. Relates to direct engagement and inherent properties.
+    pair: interstitiality
+
+  - id: behavior-parcel
+    term: Behavior Parcel
     part: 01_introduction
     definition: >
-      Main configurations of inventive parcellation: Intrinsic Contemplation, Intrinsic
-      Transformation, Interstitial Contemplation, and Interstitial Transformation.
-    related: [edified-intrinsic-contemplation, edified-intrinsic-transformation,
-              edified-interstitial-contemplation, edified-interstitial-transformation]
+      Intersection of a behavior approach and a behavior position. The four Behavior
+      Parcels are Intrinsic Contemplation, Intrinsic Transformation, Interstitial
+      Contemplation, and Interstitial Transformation.
+    related: [behavior-approach,
+              behavior-position,
+              contemplation,
+              transformation,
+              intrinsicality,
+              interstitiality]
 
-  - id: inventive-edification
-    term: Inventive Edification
+  - id: parcel-edification
+    term: Parcel Edification
     part: 01_introduction
-    definition: Continuous and expansive development of inventive parcels.
-    related: [inventive-ossification, inventive-conciliation]
+    definition: The development process of behavior parcels.
+    related: [parcel-core, parcel-calcification]
 
-  - id: edified-intrinsic-contemplation
-    term: Edified Intrinsic Contemplation
-    symbol: (cS)
+  - id: parcel-core
+    term: Parcel Core
     part: 01_introduction
-    jurisdiction: Inventive Edification
+    definition: The result of Parcel Edification.
+    related: [parcel-edification, parcel-shell, parcel-edge]
+
+  - id: parcel-calcification
+    term: Parcel Calcification
+    part: 01_introduction
+    definition: The manifestation of dysfunctional processes in behavior parcels.
+    notes: >
+      Nonreconciliation is the cause; dysfunction is the effect. A Shell is not a
+      replacement of the Core. The Core remains, closed off from the other Cores.
+    related: [parcel-shell, parcel-conciliation, parcel-core]
+
+  - id: parcel-shell
+    term: Parcel Shell
+    part: 01_introduction
+    definition: The result of Parcel Calcification. A Shell can be restored with Parcel Conciliation.
+    related: [parcel-calcification, parcel-core, parcel-conciliation]
+
+  - id: parcel-conciliation
+    term: Parcel Conciliation
+    part: 01_introduction
+    definition: The restoration of functional processes in behavior parcels.
+    notes: Conciliation is the process; reconciliation is the state it works toward.
+    related: [conciliation-guidelines, parcel-calcification, parcel-shell]
+
+  - id: conciliation-guidelines
+    term: Conciliation Guidelines
+    part: 01_introduction
+    definition: >
+      A standing method for facilitating Parcel Conciliation, structured as a set of
+      individually invocable items rather than a sequential procedure.
+    notes: >
+      Six items: Identify, Explore, Observe, Revise, Maintain (focus/periphery),
+      Refine (method/toolset). Each item can be extended with subsections (Item 2.1)
+      without renumbering the others.
+    related: [parcel-conciliation]
+
+  - id: parcel-edge
+    term: Parcel Edge
+    part: 01_introduction
+    definition: A bridge between other Behavior Parcels.
+    notes: >
+      Core, Shell, and Edge are not concentric layers. An Edge has no state. The Core
+      has authority over the Edge, and an Edge never rewrites the Core.
+    related: [parcel-core, behavior-parcel]
+  - id: intrinsic-contemplation
+    term: Intrinsic Contemplation
+    symbol: "<C>"
+    part: 01_introduction
+    jurisdiction: Behavior Parcel
+    definition: Contemplation × Intrinsicality, before edification or calcification.
+
+  - id: intrinsic-transformation
+    term: Intrinsic Transformation
+    symbol: "<T>"
+    part: 01_introduction
+    jurisdiction: Behavior Parcel
+    definition: Transformation × Intrinsicality, before edification or calcification.
+
+  - id: interstitial-contemplation
+    term: Interstitial Contemplation
+    symbol: ">C<"
+    part: 01_introduction
+    jurisdiction: Behavior Parcel
+    definition: Contemplation × Interstitiality, before edification or calcification.
+
+  - id: interstitial-transformation
+    term: Interstitial Transformation
+    symbol: ">T<"
+    part: 01_introduction
+    jurisdiction: Behavior Parcel
+    definition: Transformation × Interstitiality, before edification or calcification.
+
+  - id: core-intrinsic-contemplation
+    term: Core Intrinsic Contemplation
+    symbol: "(C)"
+    part: 01_introduction
+    jurisdiction: Parcel Core
     definition: Contemplation × Intrinsicality, edified. Field association — Sciences.
 
-  - id: edified-intrinsic-transformation
-    term: Edified Intrinsic Transformation
-    symbol: (tS)
+  - id: core-intrinsic-transformation
+    term: Core Intrinsic Transformation
+    symbol: "(T)"
     part: 01_introduction
-    jurisdiction: Inventive Edification
-    definition: >
-      Transformation × Intrinsicality, edified. Field association — Technology. This is the
-      parcel developed, beginning in Part 6, as EIT — the treatise's implementation work,
-      engaging the inherent properties of concrete tools and cases rather than the relational
-      properties EIC deliberately set aside (see attribute-position).
-    notes: >
-      Acronym: EIT, spelled out on first use per chapter rather than via a fixed disambiguation
-      rule — its "I" (Intrinsic) and EIC's "I" (Interstitial) are not the same letter meaning
-      the same thing, so the two acronyms should not be assumed to share a naming convention.
-      The remaining two parcels, Edified Intrinsic Contemplation (Sciences) and Edified
-      Interstitial Transformation (Arts), are deliberately not being developed and are not
-      given working acronyms for that reason.
-    related: [systemic-diplomacy, computational-systemics, ai-assistance, edified-interstitial-contemplation]
+    jurisdiction: Parcel Core
+    definition: Transformation × Intrinsicality, edified. Field association — Technology.
 
-  - id: edified-interstitial-contemplation
-    term: Edified Interstitial Contemplation
-    symbol: )cS(
+  - id: core-interstitial-contemplation
+    term: Core Interstitial Contemplation
+    symbol: ")C("
     part: 01_introduction
-    jurisdiction: Inventive Edification
-    definition: >
-      Contemplation × Interstitiality, edified. Field association — Philosophy. This is the
-      parcel developed in depth as EIC (Parts 2-5 of the treatise).
-    related: [attributes-dynamics, edified-intrinsic-transformation]
+    jurisdiction: Parcel Core
+    definition: Contemplation × Interstitiality, edified. Field association — Philosophy. Developed in depth as CIC (Parts 2–5).
+    notes: Acronym CIC. Symbol )C(.
+    related: [attributes-dynamics, parcel-core]
 
-  - id: edified-interstitial-transformation
-    term: Edified Interstitial Transformation
-    symbol: )tS(
+  - id: core-interstitial-transformation
+    term: Core Interstitial Transformation
+    symbol: ")T("
     part: 01_introduction
-    jurisdiction: Inventive Edification
+    jurisdiction: Parcel Core
     definition: Transformation × Interstitiality, edified. Field association — The Arts.
 
-  - id: inventive-ossification
-    term: Inventive Ossification
+  - id: shell-intrinsic-contemplation
+    term: Shell Intrinsic Contemplation
+    symbol: "[C]"
     part: 01_introduction
-    definition: The manifestation of dysfunctional processes in inventive edification.
-    notes: >
-      Occurs when interveners prioritize the edification itself over the system it serves.
-      Symbolized by inverting the Contemplation/Transformation lowercase↔uppercase convention
-      and replacing parentheses with brackets.
-    related: [inventive-conciliation]
+    jurisdiction: Parcel Shell
+    definition: Calcified form of Core Intrinsic Contemplation. Associated ideology — Scientism.
 
-  - id: ossified-intrinsic-contemplation
-    term: Ossified Intrinsic Contemplation
-    symbol: "[Cs]"
+  - id: shell-intrinsic-transformation
+    term: Shell Intrinsic Transformation
+    symbol: "[T]"
     part: 01_introduction
-    jurisdiction: Inventive Ossification
-    definition: Ossified form of Edified Intrinsic Contemplation. Associated ideology — Scientism.
+    jurisdiction: Parcel Shell
+    definition: Calcified form of Core Intrinsic Transformation. Associated ideology — Technologism.
 
-  - id: ossified-intrinsic-transformation
-    term: Ossified Intrinsic Transformation
-    symbol: "[Ts]"
+  - id: shell-interstitial-contemplation
+    term: Shell Interstitial Contemplation
+    symbol: "]C["
     part: 01_introduction
-    jurisdiction: Inventive Ossification
-    definition: Ossified form of Edified Intrinsic Transformation. Associated ideology — Technologism.
+    jurisdiction: Parcel Shell
+    definition: Calcified form of Core Interstitial Contemplation. Associated ideology — Philosophism.
 
-  - id: ossified-interstitial-contemplation
-    term: Ossified Interstitial Contemplation
-    symbol: "]Cs["
+  - id: shell-interstitial-transformation
+    term: Shell Interstitial Transformation
+    symbol: "]T["
     part: 01_introduction
-    jurisdiction: Inventive Ossification
-    definition: Ossified form of Edified Interstitial Contemplation. Associated ideology — Philosophism.
+    jurisdiction: Parcel Shell
+    definition: Calcified form of Core Interstitial Transformation. Associated ideology — Aestheticism.
 
-  - id: ossified-interstitial-transformation
-    term: Ossified Interstitial Transformation
-    symbol: "]Ts["
+  - id: edge-intrinsic-contemplation
+    term: Edge Intrinsic Contemplation
+    symbol: "{C}"
     part: 01_introduction
-    jurisdiction: Inventive Ossification
-    definition: Ossified form of Edified Interstitial Transformation. Associated ideology — Aestheticism.
+    jurisdiction: Parcel Edge
+    definition: Edge of the Intrinsic Contemplation parcel. The symbol names the home parcel only.
 
-  - id: inventive-conciliation
-    term: Inventive Conciliation
+  - id: edge-intrinsic-transformation
+    term: Edge Intrinsic Transformation
+    symbol: "{T}"
     part: 01_introduction
-    definition: The restoration of functional processes in inventive edification.
-    related: [parcels-council]
+    jurisdiction: Parcel Edge
+    definition: Edge of the Intrinsic Transformation parcel. The symbol names the home parcel only.
 
-  - id: parcels-council
-    term: Parcels Council
+  - id: edge-interstitial-contemplation
+    term: Edge Interstitial Contemplation
+    symbol: "}C{"
     part: 01_introduction
-    definition: >
-      A standing method for facilitating conciliation, structured as a constitution of
-      individually-invocable articles rather than a sequential procedure.
-    notes: "Six articles: Identify, Explore, Observe, Revise, Maintain (focus/periphery), Refine (method/toolset). Each article can be extended with subsections (e.g. Article 2.1) without renumbering the others."
+    jurisdiction: Parcel Edge
+    definition: Edge of the Interstitial Contemplation parcel. The symbol names the home parcel only.
+
+  - id: edge-interstitial-transformation
+    term: Edge Interstitial Transformation
+    symbol: "}T{"
+    part: 01_introduction
+    jurisdiction: Parcel Edge
+    definition: Edge of the Interstitial Transformation parcel. The symbol names the home parcel only.
+
 
   # ---------------------------------------------------------------------------
-  # PART 2 — ATTRIBUTES DYNAMICS (EIC overview)
+  # PART 2 — ATTRIBUTES DYNAMICS (CIC overview)
   # ---------------------------------------------------------------------------
 
   - id: attribute
     term: Attribute
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: >
       Specific quality of a system, member, or medium. Not a passive trait but a dynamic
       component interacting with behavior, structure, and purpose.
 
   - id: attributes-dynamics
     term: Attributes Dynamics
-    part: 02_attributes-dynamics
-    definition: An EIC model designed to promote analytical exploration and integration of attributes.
-    related: [attributes-regulation, attributes-structure, attributes-status, attributes-synthesis]
+    part: 02_core_interstitial_contemplation
+    definition: A CIC model designed to promote analytical exploration and integration of attributes.
+    related: [attributes-regulation,
+              attributes-structure,
+              attributes-status,
+              attributes-synthesis]
 
   - id: attributes-regulation
     term: Attributes Regulation
-    part: 02_attributes-dynamics
-    definition: EIC step that provides the rule set to explore the attributes structure and status.
-    notes: The "opening anchor" of the EIC journey.
+    part: 02_core_interstitial_contemplation
+    definition: CIC step that provides the rule set to explore the attributes structure and status.
+    notes: The "opening anchor" of the CIC journey.
 
   - id: attributes-structure
     term: Attributes Structure
-    part: 02_attributes-dynamics
-    definition: EIC step that explores the interstitial anatomy components of Behavior Dynamics.
+    part: 02_core_interstitial_contemplation
+    definition: CIC step that explores the interstitial anatomy components of Behavior Dynamics.
 
   - id: attributes-status
     term: Attributes Status
-    part: 02_attributes-dynamics
-    definition: EIC step that studies the interstitial physiology processes of Behavior Dynamics.
+    part: 02_core_interstitial_contemplation
+    definition: CIC step that studies the interstitial physiology processes of Behavior Dynamics.
 
   - id: attributes-synthesis
     term: Attributes Synthesis
-    part: 02_attributes-dynamics
-    definition: EIC step that integrates the exploration of attributes structure and status.
-    notes: The "closing anchor" of the EIC journey.
+    part: 02_core_interstitial_contemplation
+    definition: CIC step that integrates the exploration of attributes structure and status.
+    notes: The "closing anchor" of the CIC journey.
 
   - id: attribute-position
     term: Attribute Position
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: >
       Focus of systemic attributes. The two main attribute positions are intrinsic attributes
-      and interstitial attributes. EIC maintains focus on interstitial attributes.
+      and interstitial attributes. CIC maintains focus on interstitial attributes.
     related: [attribute-disposition]
 
   - id: attribute-disposition
     term: Attribute Disposition
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     status: undeveloped
-    definition: The resulting outcome of the entire EIC journey.
+    definition: The resulting outcome of the entire CIC journey.
     notes: >
       Explicitly not developed at introduction — only its trajectory is stated: Intrinsic
       Attributes → Centralization/Decentralization; Interstitial Attributes → Unification/
       Conciliation. Fully resolved in Part 5 (see status-reciprocity).
-    related: [centralization, decentralization, unification-synthesis, conciliation-synthesis]
+    related: [centralization,
+              decentralization,
+              unification-synthesis,
+              conciliation-synthesis]
 
   - id: attribute-pair
     term: Attribute Pair
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: >
-      The fundamental systemic unit in EIC (used instead of isolated attributes). Inherently
+      The fundamental systemic unit in CIC (used instead of isolated attributes). Inherently
       contains Side A, Side B, and the dynamic relationship between them. A pair is in
       "symmetry" if both sides are held with equal importance, "asymmetry" if one is prioritized.
     related: [symmetry, asymmetry]
@@ -317,64 +377,69 @@ terms:
   - id: symmetry
     term: Symmetry
     symbol: "≡"
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: Balanced, mutually-interdependent relationship between the sides of an attribute pair.
     pair: asymmetry
 
   - id: asymmetry
     term: Asymmetry
     symbol: "≢"
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: Directional prioritization within an attribute pair; broken symmetry.
     pair: symmetry
 
   - id: concatenation
     term: Concatenation
     symbol: "^"
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: Interaction between different attribute pairs, or between attributes of different paired sets.
 
   - id: accentuation
     term: Accentuation
     symbol: "←"
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: Focus on one attribute of a paired set, or on one element of a compounded interaction.
 
   - id: modulation
     term: Modulation
     symbol: "→"
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: The concrete effect of one attribute element or compound over another; alters internal dynamics.
 
   - id: attribute-operators
     term: Attribute Operators
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: >
-      How attributes are allowed to relate. EIC does not work with isolated qualities; it
+      How attributes are allowed to relate. CIC does not work with isolated qualities; it
       works with attribute pairs and five operators: symmetry, asymmetry, concatenation,
       accentuation, and modulation.
-    related: [attribute-pair, symmetry, asymmetry, concatenation, accentuation, modulation]
+    related: [attribute-pair,
+              symmetry,
+              asymmetry,
+              concatenation,
+              accentuation,
+              modulation]
 
   - id: systemic-jurisdiction
     term: Systemic Jurisdiction
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: The bounded environment that contains Conciliatorics components.
     related: [attribute-jurisdiction]
 
   - id: attribute-jurisdiction
     term: Attribute Jurisdiction
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: The bounded environment that contains Attributes Dynamics components.
     related: [jurisdictional-differentiation, jurisdictional-dissociation, jurisdictional-dissolution]
 
   - id: jurisdictional-overreach
     term: Jurisdictional Overreach
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: The process by which one jurisdiction breaks boundaries to exert control over others.
 
   - id: jurisdictional-differentiation
     term: Jurisdictional Differentiation
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: >
       Process/state in which boundaries are properly maintained; the jurisdiction is aware of
       its distinct role while cultivating healthy interactions. Promotes systemic diplomacy.
@@ -382,25 +447,28 @@ terms:
 
   - id: jurisdictional-dissociation
     term: Jurisdictional Dissociation
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: Process/state in which boundaries fracture; the jurisdiction isolates itself, forming a systemic silo.
 
   - id: jurisdictional-dissolution
     term: Jurisdictional Dissolution
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: Process/state in which boundaries merge; the jurisdiction fuses into others, forming a systemic amalgam.
 
   - id: primary-jurisdiction
     term: Primary Jurisdiction
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: The initial environment of attribute pairs within Attributes Dynamics.
     notes: Contains Stillness/Movement and Simultaneity/Successiveness.
-    related: [stillness, movement, simultaneity, successiveness]
+    related: [stillness,
+              movement,
+              simultaneity,
+              successiveness]
 
   - id: stillness
     term: Stillness
     symbol: Q
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     jurisdiction: Primary
     pair: movement
     definition: Primary attribute; spatial pole of rest.
@@ -408,7 +476,7 @@ terms:
   - id: movement
     term: Movement
     symbol: M
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     jurisdiction: Primary
     pair: stillness
     definition: Primary attribute; spatial pole of motion.
@@ -416,7 +484,7 @@ terms:
   - id: simultaneity
     term: Simultaneity
     symbol: Si
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     jurisdiction: Primary
     pair: successiveness
     definition: Primary attribute; temporal pole of co-occurrence.
@@ -424,25 +492,27 @@ terms:
   - id: successiveness
     term: Successiveness
     symbol: Su
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     jurisdiction: Primary
     pair: simultaneity
     definition: Primary attribute; temporal pole of sequence.
 
   - id: representation-type
     term: Representation Type
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     definition: >
       One of four distinct mediums used throughout Conciliatorics to express and hold concepts,
       chosen because a single medium (traditionally prose alone) cannot fully capture material
       as dense and self-referential as Attributes Dynamics. The four types compensate for one
       another's weaknesses rather than duplicating the same content in different clothes.
-    related: [discursive-representation, symbolic-representation, graphic-representation,
+    related: [discursive-representation,
+              symbolic-representation,
+              graphic-representation,
               schematic-representation]
 
   - id: discursive-representation
     term: Discursive Representation
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     jurisdiction: Representation Type
     definition: >
       Representation through written or spoken language. The traditional medium of
@@ -452,7 +522,7 @@ terms:
 
   - id: symbolic-representation
     term: Symbolic Representation
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     jurisdiction: Representation Type
     definition: >
       Representation through compact notation — the operators, letters, and equations used
@@ -462,7 +532,7 @@ terms:
 
   - id: graphic-representation
     term: Graphic Representation
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     jurisdiction: Representation Type
     definition: >
       Representation through diagrams and images. Exploits spatial and visual relationships —
@@ -471,7 +541,7 @@ terms:
 
   - id: schematic-representation
     term: Schematic Representation
-    part: 02_attributes-dynamics
+    part: 02_core_interstitial_contemplation
     jurisdiction: Representation Type
     definition: >
       Representation through structured, field-based records rather than free-flowing prose.
@@ -479,14 +549,12 @@ terms:
       time) or a diagram (clear for one instance, unwieldy for many), a schematic record can be
       filled in quickly, compared against others of its kind, and accumulated into a queryable
       library — of definitions, symbols, or worked case studies — without collapsing into
-      disorder as it grows. Also the representation type most directly legible to AI systems,
-      which makes it the natural interface for AI assistance with the material.
-    related: [representation-type, ai-assistance]
+      disorder as it grows.
+    related: [representation-type]
     notes: >
-      Storage/accumulation is the primary rationale for this representation type; its
-      AI-legibility is a secondary, compounding benefit rather than the reason it exists.
-      What an AI may do with that legibility is bounded by AI Assistance: the interpretive
-      step stays with the intervener.
+      Storage and accumulation are the reason this representation type exists. The chapter
+      notes that a schematic record is unusually legible to AI systems, and leaves that
+      as a later consideration.
 
   # ---------------------------------------------------------------------------
   # PART 3 — ATTRIBUTES STRUCTURE (interstitial anatomy)
@@ -538,7 +606,10 @@ terms:
     term: Structure Quadrant
     part: 03_attributes-structure
     definition: Concatenation of two attribute accentuations, creating a potential interstitial state.
-    related: [discernibility, observability, resolutivity, operativity]
+    related: [discernibility,
+              observability,
+              resolutivity,
+              operativity]
 
   - id: structure-quadrants-set
     term: Structure Quadrants Set
@@ -587,7 +658,10 @@ terms:
     term: Interstitial Anatomy
     part: 03_attributes-structure
     definition: Set of concrete interstitial actions, composed of structure-quadrant accentuations.
-    related: [discernment, observation, resolution, operation]
+    related: [discernment,
+              observation,
+              resolution,
+              operation]
 
   - id: interstitial-anatomy-set
     term: Interstitial Anatomy Set
@@ -1055,7 +1129,10 @@ terms:
     term: Status Dichotomies
     part: 04_attributes-status
     definition: Concatenation between the reinforcing (Consistency/Impermanence) and canceling (Balance/Imbalance) pairs.
-    related: [functionality, dysfunctionality, imperdurability, perdurability]
+    related: [functionality,
+              dysfunctionality,
+              imperdurability,
+              perdurability]
 
   - id: functionality
     term: Functionality
@@ -1260,251 +1337,22 @@ terms:
     related: [conciliation-synthesis]
     notes: Discussed via applied examples — blockchain/DAO governance, local organizations.
 
-  - id: core-eic
-    term: Core EIC
-    part: 05_attributes-synthesis
-    definition: >
-      The foundational, integrated development of EIC, running from Attributes Dynamics through
-      the close of Attributes Synthesis (Parts 2-5) — bounded by the Attributes Regulation
-      opening anchor and the Attributes Synthesis closing anchor. Checked for coherence across
-      its full span; comparatively stable.
-    related: [edge-eic, attributes-dynamics, attributes-synthesis]
-
-  - id: edge-eic
-    term: Edge EIC
-    part: 05_attributes-synthesis
-    definition: >
-      Additional EIC development extending beyond Core EIC into specific, still-evolving
-      methods. Individual Edge EIC concepts don't need to cover every Core EIC component
-      symmetrically, and can grow independently of one another.
-    notes: Operational Status is the first developed Edge EIC concept.
-    related: [core-eic, operational-status]
-
-  - id: operational-status
-    term: Operational Status
-    part: 05_attributes-synthesis
-    jurisdiction: Edge EIC
-    definition: >
-      The first developed Edge EIC concept: a deliberate combination of Operation (Attributes
-      Structure) and the functional/dysfunctional framing of Status (Attributes Status), applied
-      to the Operation compass's four cardinal directions (Proceptivity, Receptivity,
-      Fronterization, Permeability).
-    notes: >
-      Sub/Supra (s/S) mark a functional accentuation that preserves complementarity with a
-      direction's pair, paralleling Symmetry (≡). Hypo/Hyper (h/H) mark a dysfunctional
-      accentuation that has broken complementarity into opposition, paralleling Asymmetry (≢) —
-      not an "Anti-" framing (see attribute-accentuation), since they describe a dysfunctional
-      degree of the same direction rather than opposition to it. Currently developed only for
-      Operation, not yet for Discernment, Observation, or Resolution. Source prose (05_07) is
-      still an author-marked draft, pending polish — no notational or conceptual issue is open,
-      hence default "stable" status here.
-    related: [operation, edge-eic, symmetry, asymmetry, functionality, dysfunctionality]
-
-  - id: sub
-    term: Sub
-    symbol: s
-    part: 05_attributes-synthesis
-    jurisdiction: Operational Status
-    pair: supra
-    definition: >
-      Functional accentuation modulator marking reduced emphasis on an Operation direction,
-      preserving complementarity with its pair.
-
-  - id: supra
-    term: Supra
-    symbol: S
-    part: 05_attributes-synthesis
-    jurisdiction: Operational Status
-    pair: sub
-    definition: >
-      Functional accentuation modulator marking heightened emphasis on an Operation direction,
-      preserving complementarity with its pair.
-    notes: >
-      Symbol S is a prefix here, a different symbolic role from the core "S" for System used in
-      Inventive Edification/Ossification symbols (e.g. (cS), [Cs]) — position within an
-      expression disambiguates the two rather than colliding (see attribute-operators).
-
-  - id: hypo
-    term: Hypo
-    symbol: h
-    part: 05_attributes-synthesis
-    jurisdiction: Operational Status
-    pair: hyper
-    definition: >
-      Dysfunctional accentuation modulator marking a direction whose reduced emphasis has
-      broken complementarity with its pair.
-
-  - id: hyper
-    term: Hyper
-    symbol: H
-    part: 05_attributes-synthesis
-    jurisdiction: Operational Status
-    pair: hypo
-    definition: >
-      Dysfunctional accentuation modulator marking a direction whose heightened emphasis has
-      broken complementarity with its pair.
 
   # ---------------------------------------------------------------------------
-  # PART 6 — EDIFIED INTRINSIC TRANSFORMATION (EIT)
+  # COINED IN ATTRIBUTE JURISDICTION
   # ---------------------------------------------------------------------------
 
   - id: systemic-diplomacy
     term: Systemic Diplomacy
-    part: 06_edified-intrinsic-transformation
+    part: 02_core_interstitial_contemplation
     definition: >
-      What Jurisdictional Differentiation promotes: a jurisdiction aware of its own distinct
-      role, cultivating healthy interaction with neighboring jurisdictions rather than
-      isolating itself (Dissociation) or merging into them (Dissolution). Originally coined
-      in Attribute Jurisdiction (Part 2); given a worked example in Part 6, where it names the
-      intended relationship between EIC and EIT — EIC supplying relational structure, EIT
-      supplying concrete engagement, neither absorbing the other.
+      What Jurisdictional Differentiation promotes: a jurisdiction aware of its own
+      distinct role, cultivating healthy interaction with neighboring jurisdictions
+      rather than isolating itself (dissociation) or merging into them (dissolution).
     notes: >
-      The three failure modes to watch for in the EIC/EIT relationship specifically: Overreach
-      (EIC's theory revised to suit implementation convenience, or EIT dictating what a term
-      is allowed to mean), Dissociation (EIT drifting from EIC's vocabulary until it is just a
-      schema tool), Dissolution (the line between theoretical claim and implementation choice
-      blurring past recognition).
-    related: [jurisdictional-differentiation, jurisdictional-dissociation, jurisdictional-dissolution,
-              edified-intrinsic-transformation]
-
-  - id: ai-assistance
-    term: AI Assistance
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      The use of AI systems to support work with Conciliatorics. What that support can do is
-      graded by readiness. The interpretive step remains Contemplation, and remains with the
-      intervener.
-    notes: >
-      Schematic Representation is the natural interface. The chapter grades uses by
-      readiness (validated consistency work, derived case-record checks, theoretical
-      derivation engine) without treating those stage names as glossary terms. The
-      interpretive step remains Contemplation and stays with the intervener; a later
-      readiness stage does not lift that limit. Originally introduced in Attributes
-      Synthesis (Part 5); relocated to Part 6 once EIT became its own developed parcel.
-    related: [schematic-representation, contemplation, judgement, transformation,
-              systemic-diplomacy]
-
-  - id: computational-systemics
-    term: Computational Systemics
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      The computational development of models, simulations, and multi-agent arrangements
-      that engage the perspectives grouped under Systemics.
-    notes: >
-      When the Conciliatorics context is clear, Computational Systemics and Computational
-      Conciliatorics are interchangeable. The distinction stays so that other systems
-      frameworks can implement computational models and systems. The computational
-      arrangements illustrate and explore. They do not establish.
-    related: [computational-conciliatorics, agent-based-model, multi-agent-system,
-              edified-intrinsic-transformation]
-
-  - id: computational-conciliatorics
-    term: Computational Conciliatorics
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      The development of computational models and multi-agent systems according to
-      Conciliatorics principles, such as synthesis distinctions, longings, and operational
-      gradations.
-    notes: >
-      The subset of Computational Systemics organized by Conciliatorics distinctions.
-      Interchangeable with Computational Systemics when that context is clear.
-    related: [computational-systemics, conciliatorics]
-
-  - id: agent-based-model
-    term: Agent-Based Model
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      A computational model in which autonomous agents interact with one another and with
-      an environment according to explicit rules, producing system-level patterns from
-      those local interactions.
-    notes: >
-      In this treatise the arrangement is a means. Agents act on a modeling target so the
-      differences among Instrumental, Organic, and Mixed longings can be inspected. The
-      arrangement has done its job when the run ends.
-    related: [computational-systemics, multi-agent-system, modeling-target, modeling-mechanic]
-
-  - id: modeling-target
-    term: Modeling target
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      The concrete phenomenon, process, or operation that a model is built to represent
-      and that can be observed independently of the model's internal rules.
-    notes: >
-      The target is not a Conciliatorics concept. It stays fixed for a family of models
-      while the mechanics change.
-    related: [agent-based-model, modeling-mechanic]
-
-  - id: modeling-mechanic
-    term: Modeling mechanic
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      A specific rule, update procedure, constraint, or interaction pattern by which
-      agents in a model enact the modeling target.
-    notes: >
-      Mechanics may vary by track and level. The target itself remains fixed.
-    related: [modeling-target, agent-based-model]
-
-  - id: multi-agent-system
-    term: Multi-Agent System
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      A system composed of multiple interacting agents that coordinate, cooperate, or
-      compete in order to carry out tasks or achieve goals, whether in simulation or in
-      operational software.
-    notes: >
-      In this treatise the arrangement is the subject. An external task is still required,
-      and the arrangement remains available after that task ends. A scarce shared
-      computational budget can express both Functionality and Perdurability.
-    related: [computational-systemics, agent-based-model, behavior-dynamics,
-              operational-status, functionality-longing, perdurability-longing,
-              eit-mas]
-
-  - id: eit-mas
-    term: EIT-MAS
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      A multi-agent system constructed under the Conciliatorics framework.
-    notes: >
-      Edified Intrinsic Transformation Multi-Agent System. The construction is a
-      guideline for testing the treatise. The tension between Functionality and
-      Perdurability is the condition under which action occurs. A scarce shared
-      computational resource is one medium through which both longings are realized.
-    related: [multi-agent-system, intrinsic-module, interstitial-module, realization,
-              computational-systemics]
-
-  - id: intrinsic-module
-    term: Intrinsic Module
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      A defined software component, identified by what it is and how it is built.
-    notes: >
-      The pieces one can point to: an agent, a script, a retrieval function, a
-      validator, a formatter, or a subsystem. A programming module is one kind. The
-      qualifier keeps what a system is made of distinct from what it does.
-    related: [interstitial-module, realization, eit-mas, attribute-position]
-
-  - id: interstitial-module
-    term: Interstitial Module
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      A dynamic software arrangement, identified by how it relates to the system as a
-      whole.
-    notes: >
-      A systemic function. It arises from a component's place in the system. The same
-      intrinsic module can carry a different function in another system, or none, and
-      the function can persist if that intrinsic module is rewritten.
-    related: [intrinsic-module, realization, eit-mas, operation]
-
-  - id: realization
-    term: Realization
-    part: 06_edified-intrinsic-transformation
-    definition: >
-      The relation by which one or more intrinsic modules carry out an interstitial
-      module.
-    notes: >
-      Weight does not decide it. One interstitial module may be realized by several
-      intrinsic modules, and one intrinsic module may realize several interstitial
-      modules. Replacement changes the realization. An interstitial module may be
-      realized by a subsystem that has its own interstitial modules, and a reading
-      should state which level it refers to.
-    related: [intrinsic-module, interstitial-module, eit-mas]
+      Coined in Attribute Jurisdiction. Read back onto the parcels, the Edge is where
+      this diplomacy happens: dialogue between jurisdictions, under the authority of the Core.
+    related: [jurisdictional-differentiation,
+              jurisdictional-dissociation,
+              jurisdictional-dissolution,
+              parcel-edge]

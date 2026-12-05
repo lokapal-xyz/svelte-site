@@ -23,6 +23,7 @@ The hemispheres are concatenations of those cardinals. **Individual** (i) is pro
 
 A soloist at full voice is individual. A choir taking the same breath is community. A chart of the river is orientation. Entering the current is navigation.
 
+
 ![Diagram showing the interactions between Operation's components in symbolic form](../../diagrams/svg/operation.svg)
 
 The cardinal initials (N, S, E, W) sit easily on Pr, Re, Fr, and Pe. Used together they are easier to hold than either set alone.

@@ -8,7 +8,6 @@ lede: >
   compass.
 chapters:
   - 03_07_operation
-  - 05_07_operational-status
 ---
 
 *Coming soon.*

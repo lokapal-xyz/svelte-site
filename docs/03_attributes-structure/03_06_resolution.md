@@ -35,6 +35,7 @@ Their combination is **viability**. Interests, priorities, and desires have to b
 
 A symbolic version of the same diagram, and a table of references:
 
+
 ![Diagram showing the interactions between Resolution's components in symbolic form](../../diagrams/svg/resolution.svg)
 
 | **INTERACTIONS** | **SYMBOLIC REFERENCE** |

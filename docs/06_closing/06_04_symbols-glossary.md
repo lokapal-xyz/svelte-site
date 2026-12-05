@@ -2,25 +2,35 @@
 
 This is a guide to the symbolic language of *Conciliatorics*, including visual signs, notational systems, and interpretive cues used throughout diagrams and conceptual models.
 
-## Inventive Edification
+## Parcel symbols
 
-| **Symbol** | **Name**                             | **Field**  |
-|------------|--------------------------------------|------------|
-| (cS)     | Edified Intrinsic Contemplation      | Sciences   |
-| (tS)     | Edified Intrinsic Transformation     | Technology |
-| )cS(     | Edified Interstitial Contemplation   | Philosophy |
-| )tS(     | Edified Interstitial Transformation  | The Arts   |
+Every parcel symbol has three parts: a **mark pair** (the layer), an **orientation** (the position), and a **letter** (the approach). There is no constant letter for the system. Core, Shell, and Edge are not stacked layers. The word *layer* here is only a label.
 
----
+| **Marks** | **Layer** |
+|---|---|
+| `< >` | Raw parcel |
+| `( )` | Core |
+| `[ ]` | Shell |
+| `{ }` | Edge |
 
-## Inventive Ossification
+Marks that **wrap** the letter mean **Intrinsic**: `<C>`, `(C)`, `[C]`, `{C}`. Marks that **turn away** from the letter mean **Interstitial**: `>C<`, `)C(`, `]C[`, `}C{`.
 
-| **Symbol** | **Name**                             | **Ideology**  |
-|------------|--------------------------------------|------------|
-| `[Cs]`     | Ossified Intrinsic Contemplation     | Scientism   |
-| `[Ts]`     | Ossified Intrinsic Transformation    | Technologism |
-| `]Cs[`     | Ossified Interstitial Contemplation  | Philosophism |
-| `]Ts[`     | Ossified Interstitial Transformation | Aestheticism   |
+`C` is Contemplation. `T` is Transformation.
+
+| **Layer** | **Intrinsic Contemplation** | **Intrinsic Transformation** | **Interstitial Contemplation** | **Interstitial Transformation** |
+|---|:---:|:---:|:---:|:---:|
+| **Raw** | `<C>` | `<T>` | `>C<` | `>T<` |
+| **Core** | `(C)` | `(T)` | `)C(` | `)T(` |
+| **Shell** | `[C]` | `[T]` | `]C[` | `]T[` |
+| **Edge** | `{C}` | `{T}` | `}C{` | `}T{` |
+
+Field associations for the Cores: Sciences `(C)`, Technology `(T)`, Philosophy `)C(`, The Arts `)T(`.
+
+Ideologies for the Shells: Scientism `[C]`, Technologism `[T]`, Philosophism `]C[`, Aestheticism `]T[`.
+
+An Edge symbol names only its home parcel. `{T}` is the Edge of Intrinsic Transformation, and it does not list the parcels it bridges to.
+
+A lone `C` or `T` inside a mark pair names an approach. Attribute expressions from Part 3 on use those same marks only to group longer expressions, never around a lone `C` or `T`. A bare `C` in Attributes Status is Consistency, not Contemplation. `C≡` is Functionality. `(C)` is Core Intrinsic Contemplation.
 
 ---
 
@@ -172,24 +182,3 @@ This is a guide to the symbolic language of *Conciliatorics*, including visual s
 | `cΣ` | Conciliation Synthesis | `(I≡ ^ C≡) → {iD ≡ iO ≡ iR ≡ iE}` | Attributes Synthesis  |
 
 ---
-
-## Operational Status
-
-| **Symbol** | **Name** | **Pair** | **Jurisdiction** |
-|------------|----------|----------|-------------------|
-| `s`        | Sub      | s / S    | Operational Status |
-| `S`        | Supra    | s / S    | Operational Status |
-| `h`        | Hypo     | h / H    | Operational Status |
-| `H`        | Hyper    | h / H    | Operational Status |
-
-**Note**: `S` here is a prefix marking heightened emphasis on an Operation direction — a different symbolic role from the core `S` for System used in the Inventive Edification / Inventive Ossification symbols above (e.g. `(cS)`, `[Cs]`). Position within an expression disambiguates the two (see <plain>Attribute</plain> Operators); this is a deliberate reuse, not an unflagged collision.
-
-Applied to the four Operation directions:
-
-| **Operational Status** | Receptivity | Proceptivity | Fronterization | Permeability |
-|---|---|---|---|---|
-| Sub   | `sRe` | `sPr` | `sFr` | `sPe` |
-| Supra | `SRe` | `SPr` | `SFr` | `SPe` |
-| Hypo  | `hRe` | `hPr` | `hFr` | `hPe` |
-| Hyper | `HRe` | `HPr` | `HFr` | `HPe` |
-

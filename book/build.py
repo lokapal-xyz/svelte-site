@@ -59,18 +59,17 @@ LIBERTINE_FILES = (
 TITLE = "Conciliatorics"
 AUTHOR = "Lokapal"
 LEGAL = "Ricardo Pintos"
-LEDE = "A perspective within Systemics."
+LEDE = "A model of Behavior Dynamics."
 URL = "https://www.lokapal.xyz/treatise"
 
 PARTS: list[tuple[str, str | None, str | None]] = [
     ("00_front", None, None),
     ("01_introduction", "1", "Introduction"),
-    ("02_edified_interstitial_contemplation", "2", "Edified Interstitial Contemplation"),
+    ("02_core_interstitial_contemplation", "2", "Core Interstitial Contemplation"),
     ("03_attributes-structure", "3", "Attributes Structure"),
     ("04_attributes-status", "4", "Attributes Status"),
     ("05_attributes-synthesis", "5", "Attributes Synthesis"),
-    ("06_edified-intrinsic-transformation", "6", "Edified Intrinsic Transformation"),
-    ("07_closing", "7", "Closing"),
+    ("06_closing", "6", "Closing"),
 ]
 
 FONT_PATHS = [

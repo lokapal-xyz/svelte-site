@@ -14,9 +14,9 @@ export const load: PageServerLoad = ({ params }) => {
 	return {
 		entry,
 		seo: {
-			title: `${name} — EIC-Dex`,
+			title: `${name} — CIC-Dex`,
 			description: clampDescription(
-				definition && definition.length > 0 ? definition : `${name} in the Core EIC equation graph.`
+				definition && definition.length > 0 ? definition : `${name} in the CIC equation graph.`
 			)
 		}
 	};

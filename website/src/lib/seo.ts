@@ -17,7 +17,7 @@ const BOOK_ID = `${SITE_ORIGIN}/treatise#book`;
 
 export const fallbackSeo: Seo = {
 	title: SITE_NAME,
-	description: 'The public home of Conciliatorics, a perspective within Systemics.'
+	description: 'The public home of Conciliatorics, a model of Behavior Dynamics.'
 };
 
 /** Share copy for the six hubs plus home. Keep aligned with the on-page ledes. */
@@ -33,9 +33,9 @@ export const hubSeo: Record<string, Seo> = {
 		description: 'The full text of Conciliatorics, with explainer panels and inlined diagrams.'
 	},
 	'/dex': {
-		title: 'EIC-Dex — Lokapal',
+		title: 'CIC-Dex — Lokapal',
 		description:
-			'The Core EIC equation graph. Walk a family to see how a concept is formed, what it bottoms out on, and what later concepts use it.'
+			'The CIC equation graph. Walk a family to see how a concept is formed, what it bottoms out on, and what later concepts use it.'
 	},
 	'/models': {
 		title: 'Computational Systemics — Lokapal',
@@ -43,13 +43,13 @@ export const hubSeo: Record<string, Seo> = {
 			'Computational Systemics is a series of generative agent-based models that operationalize concepts from the Conciliatorics framework.'
 	},
 	'/edge': {
-		title: 'Edge EIC — Lokapal',
+		title: 'Edges — Lokapal',
 		description:
-			'Further EIC, still in play. Core EIC is the floor; these leaves grow from one point on that trunk at a time.'
+			'Extensions beyond the chapters. CIC is the developed parcel; these leaves grow from one point on that trunk at a time.'
 	},
 	'/about': {
 		title: 'About — Lokapal',
-		description: 'Lokapal (Ricardo Pintos). Conciliatorics — a perspective within Systemics.'
+		description: 'Lokapal (Ricardo Pintos). Conciliatorics — a model of Behavior Dynamics.'
 	}
 };
 
@@ -99,7 +99,7 @@ export function clampDescription(text: string, max = 200): string {
 }
 
 function pageName(title: string): string {
-	return title.replace(/\s+—\s+(Lokapal|Conciliatorics|EIC-Dex|Edge EIC)$/, '');
+	return title.replace(/\s+—\s+(Lokapal|Conciliatorics|CIC-Dex|Edges)$/, '');
 }
 
 type JsonLd = Record<string, unknown>;

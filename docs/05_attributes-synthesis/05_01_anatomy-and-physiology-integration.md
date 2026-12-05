@@ -2,9 +2,9 @@
 
 *On unending crossroads.*
 
-We now integrate Interstitial Anatomy and Interstitial Physiology. The road from Attributes Dynamics to this point has been conceptual: a map of how complex systems are structured and how they live. Attributes Synthesis is not an endpoint. It is the outermost layer of interstitiality, built on every layer beneath it.
+We now integrate Interstitial Anatomy and Interstitial Physiology. The road from Attributes Dynamics to this point has been conceptual: a map of how complex systems are structured and how they live. Attributes Synthesis is not an endpoint. It is the outermost stretch of interstitiality, built on everything beneath it.
 
-- **ATTRIBUTES SYNTHESIS**: EIC step that integrates the exploration of <plain>attributes structure</plain> and status.
+- **ATTRIBUTES SYNTHESIS**: CIC step that integrates the exploration of <plain>attributes structure</plain> and status.
 
 ![Diagram showing the components of Attributes Synthesis](../../diagrams/svg/attributes-synthesis.svg)
 

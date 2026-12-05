@@ -16,7 +16,7 @@
 				<BirdGlyph kind={bird} pose={kind === bird ? 'wings-up' : 'rest'} />
 			{/each}
 		</div>
-	{:else if kind === 'intervention'}
+	{:else if kind === 'parcels'}
 		<svg viewBox="0 0 96 56" fill="none">
 			<rect x="15" y="5" width="31" height="21" rx="4" />
 			<rect x="50" y="5" width="31" height="21" rx="4" />

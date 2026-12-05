@@ -3,7 +3,7 @@
 
 Reads docs/ in the same part order as the PDF build. Unwraps <plain> tags,
 drops diagram image links, and writes a single file with a table of contents.
-Part 7 contributes the Epilogue only. Does not modify the chapter files.
+Part 6 contributes the Epilogue only. Does not modify the chapter files.
 
     python3 book/consolidate.py
     python3 book/consolidate.py -o path/to/conciliatorics.md
@@ -22,19 +22,18 @@ DOCS = ROOT / "docs"
 DEFAULT_OUT = Path(__file__).resolve().parent / "_build" / "conciliatorics.md"
 
 # Keep in step with book/build.py. Front matter has no part title.
-# Part 7 in this file is the epilogue only; the summary and glossaries stay in docs/.
+# Part 6 in this file is the epilogue only; the summary and glossaries stay in docs/.
 PART_CHAPTERS: dict[str, set[str]] = {
-    "07_closing": {"07_01_epilogue.md"},
+    "06_closing": {"06_01_epilogue.md"},
 }
 PARTS: list[tuple[str, str | None, str | None]] = [
     ("00_front", None, None),
     ("01_introduction", "1", "Introduction"),
-    ("02_edified_interstitial_contemplation", "2", "Edified Interstitial Contemplation"),
+    ("02_core_interstitial_contemplation", "2", "Core Interstitial Contemplation"),
     ("03_attributes-structure", "3", "Attributes Structure"),
     ("04_attributes-status", "4", "Attributes Status"),
     ("05_attributes-synthesis", "5", "Attributes Synthesis"),
-    ("06_edified-intrinsic-transformation", "6", "Edified Intrinsic Transformation"),
-    ("07_closing", "7", "Closing"),
+    ("06_closing", "6", "Closing"),
 ]
 
 TITLE = "Conciliatorics"

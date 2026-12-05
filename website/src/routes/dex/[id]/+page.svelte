@@ -30,7 +30,7 @@
 
 <main class="entry">
 	<p class="kicker">
-		<a href={resolve('/dex')}>EIC-Dex</a>
+		<a href={resolve('/dex')}>CIC-Dex</a>
 		{#if family}
 			<span class="sep" aria-hidden="true">›</span>
 			<a href="{resolve('/dex')}#{kickerSlug(family.kicker)}">{family.kicker}</a>

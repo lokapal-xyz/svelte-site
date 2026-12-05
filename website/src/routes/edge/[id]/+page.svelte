@@ -16,7 +16,7 @@
 
 <main class="leaf">
 	<nav class="kicker" aria-label="Breadcrumb">
-		<a href={resolve('/edge')}>Edge EIC</a>
+		<a href={resolve('/edge')}>Edges</a>
 		{#if data.trunk}
 			<span class="sep" aria-hidden="true">›</span>
 			<a href="{resolve('/edge')}#{data.trunk.id}">{data.trunk.title}</a>

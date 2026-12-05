@@ -62,4 +62,4 @@ A surgical team making an incision, a pit crew on a stop, a chamber rising for a
 
 ---
 
-Now that the four quadrants are set, we are ready to assemble one of the most relevant sections of EIC: <plain>Interstitial Anatomy</plain>.
+Now that the four quadrants are set, we are ready to assemble one of the most relevant sections of CIC: <plain>Interstitial Anatomy</plain>.

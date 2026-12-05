@@ -1,9 +1,9 @@
 import { parse } from 'yaml';
 import type { EdgeLeaf, EdgeStatus, EdgeTrunk } from '$lib/library/types';
-import trunksSource from '../../../../library/edge-eic/edge-eic.yaml?raw';
+import trunksSource from '../../../../library/edges/edges.yaml?raw';
 import { listChapters } from './chapters';
 
-const leafFiles = import.meta.glob('../../../../library/edge-eic/leaves/*.md', {
+const leafFiles = import.meta.glob('../../../../library/edges/leaves/*.md', {
 	query: '?raw',
 	import: 'default',
 	eager: true
@@ -107,7 +107,7 @@ export function loadEdgeTrunks(): EdgeTrunk[] {
 		trunks.push(trunk);
 	}
 	if (trunks.length === 0) {
-		throw new Error('edge-eic.yaml is missing a trunks catalog');
+		throw new Error('edges.yaml is missing a trunks catalog');
 	}
 	trunksCache = trunks;
 	return trunks;
@@ -137,7 +137,7 @@ export function loadEdgeLeaves(): EdgeLeaf[] {
 	}
 
 	if (leaves.length === 0) {
-		throw new Error('library/edge-eic/leaves is empty');
+		throw new Error('library/edges/leaves is empty');
 	}
 
 	leavesCache = leaves;

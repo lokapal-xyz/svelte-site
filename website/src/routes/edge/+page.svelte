@@ -10,14 +10,14 @@
 </script>
 
 <main class="edge">
-	<h1>Edge EIC</h1>
+	<h1>Edges</h1>
 	<p class="lede">
-		Core EIC is the main work — Attributes Dynamics through Status Reciprocity. Edge EIC grows from one
-		point on that trunk at a time, without waiting for a matching development elsewhere. These
-		leaves are younger than the core. They may be revised, renamed, or reworked.
+		CIC — Attributes Dynamics through Status Reciprocity — is the developed parcel. Edges grow from one
+		point on that trunk at a time, and can later host other extensions. These leaves are younger than
+		the chapters. They may be revised, renamed, or reworked.
 	</p>
 	<p class="how">
-		This is not a second treatise. Each leaf is further EIC method on the edge of Conciliatorics.
+		This is not a second treatise. Each leaf is further method beyond the chapters.
 	</p>
 
 	<ul class="key" aria-label="Status marks">

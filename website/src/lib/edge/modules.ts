@@ -1,7 +1,7 @@
 import type { Component } from 'svelte';
 
 const modules = import.meta.glob<{ default: Component }>(
-	'../../../../library/edge-eic/leaves/*.md',
+	'../../../../library/edges/leaves/*.md',
 	{ eager: true }
 );
 

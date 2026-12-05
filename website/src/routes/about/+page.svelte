@@ -102,7 +102,7 @@
 
 	<h1>About</h1>
 	<p class="lede">
-		I'm a systems philosopher. This site is the public home of Conciliatorics, a perspective within Systemics.
+		I'm a systems philosopher. This site is the public home of Conciliatorics, a model of Behavior Dynamics.
 	</p>
 
 	<div class="body">

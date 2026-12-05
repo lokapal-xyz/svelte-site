@@ -7,8 +7,8 @@ export type Section = {
 export const sections: Section[] = [
 	{ href: '/start', label: 'Start here', blurb: 'A short walkthrough of Conciliatorics.' },
 	{ href: '/treatise', label: 'Treatise', blurb: 'The full text, with explainer panels.' },
-	{ href: '/dex', label: 'EIC-Dex', blurb: 'Trace Core EIC through the equation graph.' },
-	{ href: '/edge', label: 'Edge EIC', blurb: 'The EIC foliage, one leaf at a time.' },
+	{ href: '/dex', label: 'CIC-Dex', blurb: 'Trace CIC through the equation graph.' },
+	{ href: '/edge', label: 'Edges', blurb: 'Extensions beyond the chapters, one leaf at a time.' },
 	{ href: '/models', label: 'Models', blurb: 'Agent-based models of Conciliatorics operators.' },
 	{ href: '/about', label: 'About', blurb: 'The main project, and how to reach me.' }
 ];
